@@ -7,8 +7,8 @@ Accounts Receivable & Collections Analytics
 Project Overview
 
 An end-to-end financial and credit control analytics project analyzing invoice-level accounts receivable data to identify overdue exposure, evaluate aging concentration, and prioritize collections actions. The analysis models a strict historical portfolio snapshot as of 31 December 2024.
-• Interactive Report: Download Power BI Dashboard (`.pbix`)
-• Analytical Workbook: Download Excel Audit & Pivot Model (`.xlsx`)
+• Interactive BI Report: Open / Download Power BI File (`Accounts_Receivable_Collections_Analytics.pbix`)
+• Audit & Pivot Workbook: Open / Download Excel File (`Accounts-Receivable.xlsx`)
 
 Dashboard Preview
 
@@ -16,11 +16,14 @@ Dashboard Preview
 Power BI Interactive Report (Desktop & Mobile Layouts)
 
 
-Desktop Executive View	Mobile Responsive View	
+Desktop Executive View (Full Size)	Mobile Responsive View (Full Size)
+<img src="./ar_dashboard_desktop.png" alt="AR Desktop Dashboard" width="600"/>
+	<img src="./ar_dashboard_mobile.png" alt="AR Mobile Dashboard" width="210"/>
 
 
-Microsoft Excel Analytical Dashboard
+Microsoft Excel Analytical Dashboard (Full Size)
 
+<img src="./ar_dashboard_excel.png" alt="AR Excel Dashboard" width="750"/>
 
 Key Findings (as of 31 December 2024)
 
